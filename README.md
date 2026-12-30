@@ -1,15 +1,15 @@
-![tokyom — Software Developer](profile.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rokas-c/rokas-c/main/profile-dark.png">
+  <img alt="tokyom — Software Developer" src="https://raw.githubusercontent.com/rokas-c/rokas-c/main/profile.png" width="100%">
+</picture>
 
 ### Selected work
 
 [**Pinpoint**](https://github.com/rokas-c/Pinpoint) · Rust  
-A crosshair editor for Windows and macOS with shareable presets for each game.
+A native crosshair overlay for Windows and macOS. It follows the active game window and switches presets when you change games. [Try the presets ↗](https://rokas-c.github.io/Pinpoint/#presets)
 
-[**Oddword**](https://github.com/rokas-c/oddword) · JavaScript  
-A party game for 3–16 players in English and Lithuanian. Scan a QR code to join from your phone.
-
-[**CS2 Insta Smokes**](https://github.com/rokas-c/cs2-insta-smokes) · HTML, JavaScript  
-An offline viewer for comparing smoke lineups side by side on a second monitor.
+[**Oddword**](https://github.com/rokas-c/oddword) · JavaScript, Node.js  
+A party game for 3–16 players. One person hosts on a TV or computer. Everyone else scans a QR code and plays on their phone over local Wi-Fi. [Play a sample round ↗](https://rokas-c.github.io/oddword/#play)
 
 [**Eneba Marketplace**](https://github.com/rokas-c/eneba_website) · React, TypeScript, Go, PostgreSQL  
-A game marketplace demo with seller comparisons, region filters, and simulated checkout.
+A game key marketplace demo. If a connection drops during checkout, the buyer can retry the purchase without paying twice. [Explore the checkout design ↗](https://github.com/rokas-c/eneba_website#engineering-notes)
